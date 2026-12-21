@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Comedian",
+    "slug": "comedian",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0A",
+    "splash": { "backgroundColor": "#0A0A0A" },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.thelzf.comedian" },
+    "android": { "package": "com.thelzf.comedian", "adaptiveIcon": { "backgroundColor": "#0A0A0A" } },
+    "web": { "bundler": "metro" }
+  }
+}

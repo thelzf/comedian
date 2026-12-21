@@ -1,0 +1,275 @@
+{
+  "categories": [
+    {
+      "id": "trocadilhos", "name": "Trocadilhos", "emoji": "😈", "color": "#8B5CF6",
+      "desc": "Jogos de palavras e duplos sentidos.",
+      "jokes": [
+        "Por que o livro de matemática estava triste?\n\nPorque tinha muitos problemas.",
+        "O que o zero falou pro oito?\n\nBelo cinto!",
+        "Por que o café foi na delegacia?\n\nPorque foi roubado.",
+        "Sabe por que a planta foi ao médico?\n\nPorque estava se sentindo meio pra baixo.",
+        "O que o tomate foi fazer no banco?\n\nTirar extrato.",
+        "Qual é o cúmulo da paciência?\n\nEsperar sentado.",
+        "Por que a vaca foi pro espaço?\n\nPra ver a Via Láctea."
+      ]
+    },
+    {
+      "id": "humor-negro", "name": "Humor negro", "emoji": "💀", "color": "#FFD60A",
+      "desc": "Piadas pesadas (se tiver estômago).", "warning": true,
+      "jokes": [
+        "Qual é a diferença entre um bebê e uma pizza?\n\nA pizza não chora quando a gente enfia a faca nela.",
+        "Por que o esqueleto não brigou?\n\nPorque ele não tem estômago pra isso.",
+        "O que o coveiro disse no fim do expediente?\n\nHoje o serviço foi de matar.",
+        "Por que o esqueleto não vai a festas?\n\nPorque não tem corpo pra isso.",
+        "Meu avô morreu dormindo, em paz.\n\nJá os passageiros do ônibus que ele dirigia…"
+      ]
+    },
+    {
+      "id": "loiras", "name": "Piadas de loiras", "emoji": "👱‍♀️", "color": "#FF4D8D",
+      "desc": "A clássica e inesquecível.",
+      "jokes": [
+        "A loira estava tão distraída que caiu da escada...\n\nAinda bem que era um prédio térreo.",
+        "A loira ligou pro forno e perguntou:\n– Alô, é da padaria?\n– Não, é do fogão.",
+        "Por que a loira colocou o celular na geladeira?\n\nPra ter mensagens fresquinhas.",
+        "Por que a loira jogou o relógio pela janela?\n\nPra ver o tempo voar.",
+        "A loira pegou uma régua pra dormir.\n\nQueria saber quanto tempo ia dormir."
+      ]
+    },
+    {
+      "id": "curtas", "name": "Piadas curtas", "emoji": "⚡", "color": "#FFD60A",
+      "desc": "Rápidas, boas e objetivas.",
+      "jokes": [
+        "O que é um pontinho amarelo no céu?\n\nUm yellowcóptero.",
+        "Qual o peixe que caiu do 10º andar?\n\nAaaaaaatum!",
+        "O que o pato disse pra pata?\n\nVem quá!",
+        "Qual a fruta que anda de trem?\n\nO kiwiiiii.",
+        "Por que o pinheiro não se perde?\n\nPorque ele tem uma pinha."
+      ]
+    },
+    {
+      "id": "nerd", "name": "Piadas de nerd", "emoji": "🤓", "color": "#22D3EE",
+      "desc": "Só para os inteligentes (ou não).",
+      "jokes": [
+        "Por que o computador foi ao médico?\n\nPorque estava com vírus.",
+        "A diferença entre o inteligente e o sábio é que o sábio aprende com os próprios erros.\n\nO nerd aprende com o Stack Overflow.",
+        "Quantos físicos são necessários pra trocar uma lâmpada?\n\nDepende do referencial.",
+        "O que o elétron disse quando perdeu a carga?\n\nTenho certeza: fiquei positivo.",
+        "Por que o Pi não tem namorada?\n\nPorque ele nunca termina nada."
+      ]
+    },
+    {
+      "id": "casal", "name": "Piadas de casal", "emoji": "❤️", "color": "#EF4444",
+      "desc": "Rir do amor também é bom.",
+      "jokes": [
+        "– Amor, o que você vê em mim?\n– Agora? Um monte de defeitos que eu não via antes.",
+        "Ela: você nunca me ouve!\n\nEle: que bonito, quem te deu esse brinco?",
+        "Casamento é igual a um banho de banheira:\n\ndepois de um tempo, a água esfria.",
+        "– Amor, se eu morresse você casaria de novo?\n– Não, já tô cansado."
+      ]
+    },
+    {
+      "id": "aleatorias", "name": "Aleatórias", "emoji": "🎲", "color": "#A3A3A3",
+      "desc": "Uma mistura de tudo!", "mix": true, "jokes": []
+    },
+    {
+      "id": "ruins", "name": "Piadas ruins", "emoji": "🤦", "color": "#F97316",
+      "desc": "Tão ruins que ficam boas.",
+      "jokes": [
+        "Por que o jacaré tirou o filho da escola?\n\nPorque ele réptil de ano.",
+        "O que o mar disse pra praia?\n\nNada. Só deu uma onda.",
+        "Qual é o contrário de volátil?\n\nVem cá, sobrinho.",
+        "Por que a galinha atravessou a rua?\n\nPra chegar do outro lado. Desculpa."
+      ]
+    },
+    {
+      "id": "familia", "name": "Família", "emoji": "👨‍👩‍👧", "color": "#34D399",
+      "desc": "Pais, mães, filhos, irmãos e parentes.",
+      "jokes": [
+        "– Mãe, posso ir na festa?\n– Pergunta pro seu pai.\n– Ele disse pra perguntar pra você.\n– Então não.",
+        "Por que o filho levou uma escada pra escola?\n\nPorque ia pro ensino médio... e médio é alto.",
+        "Minha tia disse que eu tô crescendo.\n\nTia, tenho 35 anos. É pra lado."
+      ]
+    },
+    {
+      "id": "pai", "name": "Piadas de pai", "emoji": "👨‍👧", "color": "#60A5FA",
+      "desc": "As clássicas \"dad jokes\".",
+      "jokes": [
+        "– Pai, tô com fome.\n– Prazer, Fome. Eu sou o pai.",
+        "Filho, sabe por que o livro não tem medo?\n\nPorque ele tem capa.",
+        "– Pai, vou tomar banho.\n– Leva um copo, é mais fácil."
+      ]
+    },
+    {
+      "id": "escola", "name": "Escola", "emoji": "🏫", "color": "#FBBF24",
+      "desc": "Alunos, professores, provas e faculdade.",
+      "jokes": [
+        "Professora: Joãozinho, cite cinco animais da África.\n\nJoãozinho: Quatro leões e uma girafa.",
+        "Por que o lápis foi pra diretoria?\n\nPorque estava sem ponta de respeito.",
+        "– Professor, posso ser punido por algo que não fiz?\n– Claro que não.\n– Ótimo, não fiz o dever."
+      ]
+    },
+    {
+      "id": "trabalho", "name": "Trabalho", "emoji": "💼", "color": "#94A3B8",
+      "desc": "Chefe, reunião, salário e escritório.",
+      "jokes": [
+        "Essa reunião podia ter sido um e-mail.\n\nE esse e-mail podia ter sido um silêncio.",
+        "Chefe: você chegou atrasado de novo!\n\nFuncionário: mas saí cedo pra compensar.",
+        "Meu salário é igual a um eclipse:\n\ntodo mundo fala, mas quase ninguém vê."
+      ]
+    },
+    {
+      "id": "programadores", "name": "Programadores", "emoji": "💻", "color": "#A78BFA",
+      "desc": "Uma subcategoria própria para devs.",
+      "jokes": [
+        "Por que o programador confunde Halloween com Natal?\n\nPorque OCT 31 = DEC 25.",
+        "Na minha máquina funciona.\n\nEntão vamos mandar sua máquina pro cliente.",
+        "Quantos programadores são necessários pra trocar uma lâmpada?\n\nNenhum. É problema de hardware.",
+        "Existem 10 tipos de pessoas:\n\nas que entendem binário e as que não entendem."
+      ]
+    },
+    {
+      "id": "gamers", "name": "Gamers", "emoji": "🎮", "color": "#4ADE80",
+      "desc": "Jogos, consoles, PC e vida gamer.",
+      "jokes": [
+        "Minha mãe pediu pra eu largar o jogo e lavar a louça.\n\nPausei. Mas ela não entende que é online.",
+        "Por que o gamer não sai de casa?\n\nPorque lá fora o gráfico é bonito, mas a história é muito parada.",
+        "Lag não é desculpa.\n\nÉ um estilo de vida."
+      ]
+    },
+    {
+      "id": "ia", "name": "Inteligência Artificial", "emoji": "🤖", "color": "#38BDF8",
+      "desc": "Robôs, chatbots e tecnologia.",
+      "jokes": [
+        "Pedi pra IA contar uma piada sobre ela mesma.\n\nEla respondeu: \"Como modelo de linguagem, não tenho senso de humor.\" Rimos muito.",
+        "Por que o robô foi ao psicólogo?\n\nEstava com crise de identidade: não sabia se era 0 ou 1.",
+        "A IA vai roubar nossos empregos?\n\nSe ela quiser ir às reuniões, pode ficar."
+      ]
+    },
+    {
+      "id": "animais", "name": "Animais", "emoji": "🐶", "color": "#D97706",
+      "desc": "Cachorro, gato, papagaio etc.",
+      "jokes": [
+        "O que o cachorro disse ao sentar na lixa?\n\nAu au... digo, ai ai.",
+        "Por que o gato não joga baralho na selva?\n\nTem muito guepardo.",
+        "O papagaio falou tanto que virou podcast."
+      ]
+    },
+    {
+      "id": "bar", "name": "Bar e boteco", "emoji": "🍻", "color": "#F59E0B",
+      "desc": "Situações e conversas de bar.",
+      "jokes": [
+        "– Garçom, tem uma mosca na minha cerveja!\n– Calma, ela não bebe muito.",
+        "Entrei no bar pra tomar só uma.\n\nTomei uma de cada.",
+        "O bêbado chega em casa e a esposa pergunta: são horas?\n\nEle responde: são, todas elas."
+      ]
+    },
+    {
+      "id": "futebol", "name": "Futebol", "emoji": "⚽", "color": "#22C55E",
+      "desc": "Jogadores, juiz, torcida e afins.",
+      "jokes": [
+        "Por que o juiz não joga bola?\n\nPorque ele só apita.",
+        "Meu time é igual a um relógio parado:\n\nacerta duas vezes por ano.",
+        "O goleiro foi ao banco.\n\nFicou lá o jogo todo."
+      ]
+    },
+    {
+      "id": "medicos", "name": "Médicos", "emoji": "🩺", "color": "#2DD4BF",
+      "desc": "Médico, paciente e consultório.",
+      "jokes": [
+        "– Doutor, eu me sinto invisível.\n– Próximo!",
+        "– Doutor, quebrei o braço em dois lugares.\n– Então não volte mais nesses lugares.",
+        "O médico disse que eu preciso parar de jantar tarde.\n\nAgora eu janto cedo. Duas vezes."
+      ]
+    },
+    {
+      "id": "policia", "name": "Polícia", "emoji": "👮", "color": "#3B82F6",
+      "desc": "Situações fictícias com polícia e trânsito.",
+      "jokes": [
+        "– O senhor sabe por que eu te parei?\n– Porque eu era o único na rua?",
+        "Policial: documento do carro!\n\nMotorista: pode deixar, o carro já sabe que é carro."
+      ]
+    },
+    {
+      "id": "transito", "name": "Trânsito", "emoji": "🚗", "color": "#EAB308",
+      "desc": "Motorista, carro, moto, Uber e CNH.",
+      "jokes": [
+        "O motorista de aplicativo perguntou: \"Ar ou janela?\"\n\nRespondi: \"Os dois, o ar tá caro.\"",
+        "Por que o carro foi à escola?\n\nPra tirar a carteira.",
+        "Trânsito é o único lugar onde todo mundo acha que o outro é que não sabe dirigir."
+      ]
+    },
+    {
+      "id": "dinheiro", "name": "Dinheiro", "emoji": "💰", "color": "#10B981",
+      "desc": "Salário, boleto, banco, dívida e PIX.",
+      "jokes": [
+        "Meu dinheiro é igual a fantasma:\n\nouço falar, mas nunca vi.",
+        "O boleto vence, o salário não chega.\n\nQuem tá ganhando é o boleto.",
+        "Fiz um PIX pra mim mesmo.\n\nPra sentir como é receber dinheiro."
+      ]
+    },
+    {
+      "id": "comida", "name": "Comida", "emoji": "🍔", "color": "#FB923C",
+      "desc": "Restaurantes, comida e cozinha.",
+      "jokes": [
+        "Por que o hambúrguer foi à academia?\n\nPra ganhar mais pão... digo, peito.",
+        "O que a alface disse pro tomate?\n\nVamos salada juntos?",
+        "Fiz dieta por uma semana.\n\nPerdi sete dias."
+      ]
+    },
+    {
+      "id": "infantis", "name": "Infantis", "emoji": "🧒", "color": "#F472B6",
+      "desc": "Piadas leves para crianças.",
+      "jokes": [
+        "O que é, o que é: cai em pé e corre deitado?\n\nA chuva.",
+        "Por que a girafa tem pescoço comprido?\n\nPorque o pé dela é muito chulé.",
+        "Qual o animal que anda com uma pata?\n\nO pato."
+      ]
+    },
+    {
+      "id": "tiozao", "name": "Tiozão", "emoji": "🧓", "color": "#FDE047",
+      "desc": "Churrasco, pavê e clássicos de família.",
+      "jokes": [
+        "É pavê ou pacumê?",
+        "– Tio, passa o sal?\n– Passo. Pra onde ele vai?",
+        "Sabe o que o churrasqueiro falou pra carne?\n\nVocê tá no ponto pra mim."
+      ]
+    },
+    {
+      "id": "standup", "name": "Stand-up", "emoji": "🎤", "color": "#C084FC",
+      "desc": "Textos maiores e histórias engraçadas.",
+      "jokes": [
+        "Fui na academia pela primeira vez. O instrutor perguntou qual era meu objetivo.\n\nEu disse: sair daqui vivo. Ele riu. Eu não estava brincando.",
+        "Minha mãe tem um superpoder: ela sabe exatamente onde está qualquer objeto da casa.\n\nMas se for ela que perdeu, a culpa é de todo mundo."
+      ]
+    },
+    {
+      "id": "internet", "name": "Internet", "emoji": "📱", "color": "#06B6D4",
+      "desc": "Redes sociais, memes e vida online.",
+      "jokes": [
+        "Fiquei sem internet e conversei com a minha família.\n\nParecem pessoas legais.",
+        "Por que o influencer atravessou a rua?\n\nPublicidade.",
+        "Ativei o modo avião.\n\nMas continuo no chão."
+      ]
+    },
+    {
+      "id": "inteligentes", "name": "Inteligentes", "emoji": "🧠", "color": "#E879F9",
+      "desc": "Lógica e conhecimento.",
+      "jokes": [
+        "Um nêutron entra num bar e pergunta quanto custa a bebida.\n\nO garçom responde: pra você, sem carga.",
+        "Heisenberg é parado pela polícia: \"O senhor sabe a que velocidade estava?\"\n\n\"Não, mas sei exatamente onde estou.\""
+      ]
+    },
+    {
+      "id": "adultas", "name": "Adultas", "emoji": "🔞", "color": "#DC2626",
+      "desc": "Conteúdo adulto, desativado por padrão.", "adult": true,
+      "jokes": [
+        "Na lua de mel, a noiva perguntou: \"Amor, você vai ser sempre carinhoso assim?\"\n\nEle: \"Até a fatura do cartão chegar.\"",
+        "Ele disse que era bom de cama.\n\nDormiu em 3 minutos."
+      ]
+    },
+    {
+      "id": "em-alta", "name": "Em alta", "emoji": "🔥", "color": "#F43F5E",
+      "desc": "As mais curtidas recentemente.", "trending": true, "jokes": []
+    }
+  ]
+}
